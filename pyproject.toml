@@ -6,7 +6,25 @@ build-backend = "setuptools.build_meta"
 name = "hy3d-cli"
 version = "0.1.0"
 description = "Command line client for Tencent HY 3D Studio (geo, texture, rigging, animation)."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Toprak Talha Karcılar" }]
+keywords = ["cli", "mcp", "playwright", "text-to-3d", "3d-generation", "rigging", "animation"]
 requires-python = ">=3.11"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Multimedia :: Graphics :: 3D Modeling",
+    "Topic :: Utilities",
+]
 dependencies = [
     "playwright>=1.49",
     "mcp>=1.2,<2",
@@ -14,6 +32,11 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.urls]
+Homepage = "https://github.com/toprakpt1/hy3d-cli"
+Repository = "https://github.com/toprakpt1/hy3d-cli"
+Issues = "https://github.com/toprakpt1/hy3d-cli/issues"
 
 [project.scripts]
 hy3d = "hy3d.cli:main"

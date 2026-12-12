@@ -10,8 +10,8 @@ The site answers HTTP 429 when too many generations are in flight, so the
 runner keeps a small pool, paces submissions and backs off on 429 instead of
 giving up.
 
-    python3 scripts/run_props.py --manifest ../../psx-horror-vol1/batch2.json
-    python3 scripts/run_props.py --manifest ... --submit --convert 'cd ... && ...'
+    python3 scripts/run_props.py --manifest props.json
+    python3 scripts/run_props.py --manifest props.json --submit --convert 'python3 convert.py --name {name} --file {file}'
 
 Without ``--submit`` it only prints the plan.
 """
@@ -76,7 +76,7 @@ def tally(state: dict) -> dict:
 def write_status(path: Path, manifest: Path, state: dict, note: str) -> None:
     c = tally(state)
     lines = [
-        "# batch2 durumu",
+        "# hy3d-cli batch status",
         "",
         f"- manifest: `{manifest.name}`",
         f"- tamamlanan: **{c['done']}/{c['total']}** (geometri {c['geo']}, dokulu {c['tex']})",

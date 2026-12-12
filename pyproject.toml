@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hy3d-cli"
+version = "0.1.0"
+description = "Command line client for Tencent HY 3D Studio (geo, texture, rigging, animation)."
+requires-python = ">=3.11"
+dependencies = [
+    "playwright>=1.49",
+    "mcp>=1.2,<2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+hy3d = "hy3d.cli:main"
+hy3d-mcp = "hy3d.mcp_server:main"
+
+[tool.setuptools.packages.find]
+include = ["hy3d*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,5 +1,7 @@
 # hy3d-cli
 
+[**English**](README.md) | [Türkçe](README.tr.md)
+
 [![CI](https://github.com/toprakpt1/hy3d-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/toprakpt1/hy3d-cli/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
